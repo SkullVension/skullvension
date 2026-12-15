@@ -59,7 +59,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 <h2 align="center">📊 GitHub Overview</h2>
 
 <p align="center">
-  <img src="metrics.base.svg" alt="GitHub overview" width="100%"/>
+  <img src="assets/metrics.base.svg" alt="GitHub overview" width="100%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -67,7 +67,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 <h2 align="center">🧊 3D Contribution Calendar</h2>
 
 <p align="center">
-  <img src="metrics.isocalendar.svg" alt="3D contribution calendar" width="100%"/>
+  <img src="assets/metrics.isocalendar.svg" alt="3D contribution calendar" width="100%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -76,8 +76,8 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top"><img src="metrics.languages.svg" alt="Languages" width="100%"/></td>
-    <td width="50%" valign="top"><img src="metrics.habits.svg" alt="Coding habits" width="100%"/></td>
+    <td width="50%" valign="top"><img src="assets/metrics.languages.svg" alt="Languages" width="100%"/></td>
+    <td width="50%" valign="top"><img src="assets/metrics.habits.svg" alt="Coding habits" width="100%"/></td>
   </tr>
 </table>
 
@@ -86,7 +86,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 <h2 align="center">🏆 Achievements</h2>
 
 <p align="center">
-  <img src="metrics.achievements.svg" alt="Achievements" width="100%"/>
+  <img src="assets/metrics.achievements.svg" alt="Achievements" width="100%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
