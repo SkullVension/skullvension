@@ -1,59 +1,57 @@
-<!-- Put this README.md and the "assets" folder in your repo SkullVension/SkullVension -->
+<!-- Put this README.md and the "assets/divider.svg" file in your repo SkullVension/SkullVension -->
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="SkullVension" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=SkullVension&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
 
 <a href="https://github.com/SkullVension">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&height=45&lines=Hey+%F0%9F%91%8B+welcome+to+my+profile;Building+clean%2C+fast+%26+animated+websites;Exploring+AI-powered+developer+tools;Always+polishing+the+details+%E2%9C%A8" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=50&lines=Building+fast%2C+clean+%26+animated+web+experiences;Exploring+AI-powered+developer+tools;HTML+%7C+CSS+%7C+JavaScript+%7C+Firebase+%7C+Vite" alt="Typing animation"/>
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=SkullVension&label=Visitors&color=7c3aed&style=flat-square" alt="Visitors"/>
-<a href="https://github.com/SkullVension?tab=followers"><img src="https://img.shields.io/github/followers/SkullVension?style=flat-square&logo=github&color=db2777&labelColor=0d1117" alt="Followers"/></a>
-<a href="https://skullvension.pages.dev"><img src="https://img.shields.io/badge/Portfolio-visit-06b6d4?style=flat-square&logo=cloudflarepages&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
+<img src="https://komarev.com/ghpvc/?username=SkullVension&label=Profile+Views&color=8b5cf6&style=for-the-badge" alt="Profile views"/>
+<a href="https://github.com/SkullVension?tab=followers"><img src="https://img.shields.io/github/followers/SkullVension?style=for-the-badge&logo=github&color=6d28d9&labelColor=0d1117" alt="Followers"/></a>
+<a href="https://skullvension.pages.dev"><img src="https://img.shields.io/badge/Portfolio-skullvension.pages.dev-a78bfa?style=for-the-badge&logo=cloudflarepages&logoColor=white&labelColor=0d1117" alt="Portfolio"/></a>
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">✦ About</h2>
-
-<p align="center">
-I build websites and web apps, and I care a lot about how they look, feel and move.<br/>
-Lately I'm into AI-powered tools and anything that makes development faster and more fun.
-</p>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<h2 align="center">✦ Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,firebase,vite,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
-</p>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-<h2 align="center">✦ Stats</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SkullVension&show_icons=true&theme=transparent&hide_border=true&title_color=c4b5fd&icon_color=f472b6&text_color=d1d5db&ring_color=a78bfa" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkullVension&layout=compact&theme=transparent&hide_border=true&title_color=c4b5fd&text_color=d1d5db" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SkullVension&theme=transparent&hide_border=true&ring=a78bfa&fire=f472b6&currStreakLabel=c4b5fd&sideLabels=d1d5db&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" alt="Streak"/>
-</p>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<sub>Thanks for stopping by ✦ a star on anything you like is always appreciated</sub>
+<img src="https://skillicons.dev/icons?i=html,css,js,firebase,vite,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SkullVension&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&ring_color=a78bfa" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkullVension&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=SkullVension&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="Streak stats"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://skullvension.pages.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Portfolio"/></a>
+<a href="https://github.com/SkullVension"><img src="https://img.shields.io/badge/GitHub-SkullVension-6d28d9?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/></a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=100&section=footer" width="100%" alt=""/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1500&color=8B5CF6&center=true&vCenter=true&width=520&lines=Thanks+for+stopping+by+%E2%9C%A8;Star+a+repo+if+you+liked+something+%E2%AD%90;Let's+build+something+great+together" alt="Footer typing"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
