@@ -59,7 +59,7 @@ const skullvension = {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SkullVension&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://ghchart.rshah.org/a78bfa/SkullVension" alt="Contribution graph" width="100%"/>
 
 </div>
 
@@ -69,7 +69,6 @@ const skullvension = {
 
 <div align="center">
 
-<!-- Requires the workflow in snake.yml (see below). It generates the "output" branch automatically. -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SkullVension/SkullVension/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SkullVension/SkullVension/output/github-contribution-grid-snake.svg">
@@ -94,36 +93,3 @@ const skullvension = {
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%" alt="Footer wave"/>
 
 </div>
-
-<!--
-=====================================================
-OPTIONAL: Snake animation workflow
-Save as: .github/workflows/snake.yml in the SkullVension/SkullVension repo
-=====================================================
-
-name: Generate Snake
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-permissions:
-  contents: write
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
--->
