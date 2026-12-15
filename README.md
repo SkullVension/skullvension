@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=SkullVension&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=250&section=header&text=SkullVension&fontSize=74&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
 
 <a href="https://github.com/SkullVension">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Hey+%F0%9F%91%8B+welcome+to+my+corner+of+GitHub;Building+fast%2C+clean+%26+animated+web+experiences;Exploring+AI-powered+developer+tools;Sweating+the+small+details+%E2%9C%A8" alt="Typing animation"/>
@@ -56,7 +56,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">📊 Live Stats</h2>
+<h2 align="center">📊 GitHub Overview</h2>
 
 <p align="center">
   <img src="metrics.base.svg" alt="GitHub overview" width="100%"/>
@@ -72,10 +72,21 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<h2 align="center">💻 Most Used Languages</h2>
+<h2 align="center">💻 Languages &amp; Coding Habits</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top"><img src="metrics.languages.svg" alt="Languages" width="100%"/></td>
+    <td width="50%" valign="top"><img src="metrics.habits.svg" alt="Coding habits" width="100%"/></td>
+  </tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">🏆 Achievements</h2>
 
 <p align="center">
-  <img src="metrics.languages.svg" alt="Most used languages" width="100%"/>
+  <img src="metrics.achievements.svg" alt="Achievements" width="100%"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
