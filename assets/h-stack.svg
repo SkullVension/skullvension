@@ -1,24 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Tech Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76" role="img" aria-label="Tech Stack">
   <defs>
-    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.33" stop-color="#f472b6"/>
-      <stop offset="0.66" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
+    <linearGradient id="bone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f3ea"/><stop offset="1" stop-color="#b9b4a3"/></linearGradient>
+    <radialGradient id="eye"><stop offset="0" stop-color="#fff1f2"/><stop offset="0.22" stop-color="#ef4444"/><stop offset="0.65" stop-color="#b91c1c" stop-opacity="0.55"/><stop offset="1" stop-color="#7f1d1d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lf"><stop offset="0" stop-color="#ef4444" stop-opacity="0"/><stop offset="1" stop-color="#b91c1c"/></linearGradient>
+    <linearGradient id="rf"><stop offset="0" stop-color="#b91c1c"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient>
   </defs>
-  <rect x="40" y="34" width="329" height="2" rx="1" fill="url(#flow)" opacity="0.85">
-    <animate attributeName="opacity" values="0;0.85" dur="1s" fill="freeze"/>
+  <rect x="40" y="37" width="286" height="2" fill="url(#lf)"/>
+  <rect x="674" y="37" width="286" height="2" fill="url(#rf)"/>
+  <g transform="translate(354 39) scale(.21)"><path d="M0,-92 C-52,-92 -82,-58 -82,-16 C-82,12 -70,30 -54,42 L-54,64 C-54,72 -48,78 -40,78 L40,78 C48,78 54,72 54,64 L54,42 C70,30 82,12 82,-16 C82,-58 52,-92 0,-92Z" fill="url(#bone)"/><path d="M-32,-34 C-54,-34 -60,-8 -48,8 C-40,18 -22,18 -16,6 C-8,-10 -14,-34 -32,-34Z" fill="#08080a"/><path d="M-32,-34 C-54,-34 -60,-8 -48,8 C-40,18 -22,18 -16,6 C-8,-10 -14,-34 -32,-34Z" transform="scale(-1 1)" fill="#08080a"/><path d="M0,16 L-10,38 C-6,43 6,43 10,38Z" fill="#08080a"/><path d="M-40,54 H40 M-30,54 V76 M-15,54 V78 M0,54 V78 M15,54 V78 M30,54 V76" fill="none" stroke="#1a1a1c" stroke-width="3" stroke-linecap="round"/><circle cx="-34" cy="-8" r="19" fill="url(#eye)"><animate attributeName="opacity" values="1;.55;1;.8;.4;1" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="34" cy="-8" r="19" fill="url(#eye)"><animate attributeName="opacity" values="1;.7;.4;1;.6;1" dur="3.9s" repeatCount="indefinite"/></circle></g>
+  <g transform="translate(646 39) scale(.21)"><path d="M0,-92 C-52,-92 -82,-58 -82,-16 C-82,12 -70,30 -54,42 L-54,64 C-54,72 -48,78 -40,78 L40,78 C48,78 54,72 54,64 L54,42 C70,30 82,12 82,-16 C82,-58 52,-92 0,-92Z" fill="url(#bone)"/><path d="M-32,-34 C-54,-34 -60,-8 -48,8 C-40,18 -22,18 -16,6 C-8,-10 -14,-34 -32,-34Z" fill="#08080a"/><path d="M-32,-34 C-54,-34 -60,-8 -48,8 C-40,18 -22,18 -16,6 C-8,-10 -14,-34 -32,-34Z" transform="scale(-1 1)" fill="#08080a"/><path d="M0,16 L-10,38 C-6,43 6,43 10,38Z" fill="#08080a"/><path d="M-40,54 H40 M-30,54 V76 M-15,54 V78 M0,54 V78 M15,54 V78 M30,54 V76" fill="none" stroke="#1a1a1c" stroke-width="3" stroke-linecap="round"/><circle cx="-34" cy="-8" r="19" fill="url(#eye)"><animate attributeName="opacity" values="1;.55;1;.8;.4;1" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="34" cy="-8" r="19" fill="url(#eye)"><animate attributeName="opacity" values="1;.7;.4;1;.6;1" dur="2.8s" repeatCount="indefinite"/></circle></g>
+  <text x="500" y="47" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="6" fill="#f6f3ea">TECH STACK</text>
+  <rect x="460" y="62" width="79" height="2" fill="#ef4444">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/>
   </rect>
-  <rect x="631" y="34" width="329" height="2" rx="1" fill="url(#flow)" opacity="0.85">
-    <animate attributeName="opacity" values="0;0.85" dur="1s" fill="freeze"/>
-  </rect>
-  <rect x="371" y="29" width="12" height="12" rx="2" fill="#a78bfa" transform="rotate(45 377 35)">
-    <animate attributeName="fill" values="#a78bfa;#f472b6;#67e8f9;#a78bfa" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <rect x="617" y="29" width="12" height="12" rx="2" fill="#67e8f9" transform="rotate(45 623 35)">
-    <animate attributeName="fill" values="#67e8f9;#a78bfa;#f472b6;#67e8f9" dur="6s" repeatCount="indefinite"/>
-  </rect>
-  <text x="500" y="44" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="5" fill="url(#flow)" opacity="0">TECH STACK
-    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
-  </text>
 </svg>
