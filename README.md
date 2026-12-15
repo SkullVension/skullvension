@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=250&section=header&text=SkullVension&fontSize=74&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=250&section=header&text=SkullVension&fontSize=74&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Automation%20Builder%20%E2%80%A2%20Security%20Learner&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
 
 <a href="https://github.com/SkullVension">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Hey+%F0%9F%91%8B+welcome+to+my+corner+of+GitHub;Building+fast%2C+clean+%26+animated+web+experiences;Exploring+AI-powered+developer+tools;Sweating+the+small+details+%E2%9C%A8" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Hey+%F0%9F%91%8B+welcome+to+my+corner+of+GitHub;Building+full-stack+web+apps%2C+front+to+back;Automating+the+jobs+that+take+too+long;Learning+how+systems+break+%E2%80%94+and+how+to+harden+them" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -22,26 +22,32 @@
 <h2 align="center">👋 About Me</h2>
 
 <p align="center">
-I'm a web developer who loves turning ideas into fast, clean and good-looking websites and web apps.<br/>
-I care about the details: smooth animations, tidy layouts and interfaces that feel great to use.
+I'm a full-stack developer who loves creative projects, the kind where the front end,<br/>
+the back end and the data all have to work together.
 </p>
 
 <p align="center">
-Right now I'm building full web apps with a Firebase backend, moving projects onto modern tooling like Vite,<br/>
-and exploring how AI can make development faster and more creative.
+I also enjoy building automated tools for the jobs that take too long<br/>
+or get too complicated to do by hand.
 </p>
 
 <p align="center">
-I'm always open to new ideas, collaborations and feedback, so feel free to say hi.
+Cybersecurity is my other interest. I'm still learning, but I love figuring out<br/>
+how systems break and how to make them harder to break.
+</p>
+
+<p align="center">
+<b>I'm available for projects</b>, so reach out through my portfolio.
 </p>
 
 <div align="center">
 
 | | |
 |:--|:--|
-| 💼 **What I do** | Web design & development |
-| 🔭 **Exploring** | AI-powered tools and workflows |
-| 🧰 **Working with** | HTML · CSS · JavaScript · Firebase · Vite |
+| 💼 **What I do** | Full-stack web development & automation |
+| 🛡️ **Also into** | Cybersecurity (always learning) |
+| 🧰 **Languages** | JavaScript · TypeScript · HTML · CSS · Shell · Motoko |
+| ☁️ **Tooling** | Firebase · Vite · Git · Cloudflare |
 | 🌐 **Portfolio** | [skullvension.pages.dev](https://skullvension.pages.dev) |
 
 </div>
@@ -51,7 +57,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 <h2 align="center">🛠️ Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,firebase,vite,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,firebase,vite,bash,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -108,6 +114,7 @@ I'm always open to new ideas, collaborations and feedback, so feel free to say h
 <div align="center">
 
 <a href="https://skullvension.pages.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-a78bfa?style=for-the-badge&labelColor=0d1117" alt="Portfolio"/></a>
+<img src="https://img.shields.io/badge/Available_for-Projects-22c55e?style=for-the-badge&labelColor=0d1117" alt="Available for projects"/>
 <a href="https://github.com/SkullVension"><img src="https://img.shields.io/badge/GitHub-SkullVension-6d28d9?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"/></a>
 
 <br/><br/>
