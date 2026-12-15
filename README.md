@@ -1,11 +1,12 @@
-<!-- Put this README.md and the "assets/divider.svg" file in your repo SkullVension/SkullVension -->
+<!-- Files for repo SkullVension/SkullVension:
+     README.md, assets/divider.svg, .github/workflows/metrics.yml, .github/workflows/snake.yml -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=SkullVension&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=SkullVension&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Web%20Developer%20%E2%80%A2%20AI%20Tooling%20Explorer%20%E2%80%A2%20Pixel%20Perfectionist&descSize=18&descAlignY=58" alt="SkullVension header" width="100%"/>
 
 <a href="https://github.com/SkullVension">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=50&lines=Building+fast%2C+clean+%26+animated+web+experiences;Exploring+AI-powered+developer+tools;HTML+%7C+CSS+%7C+JavaScript+%7C+Firebase+%7C+Vite" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&height=50&lines=Hey+%F0%9F%91%8B+welcome+to+my+corner+of+GitHub;Building+fast%2C+clean+%26+animated+web+experiences;Exploring+AI-powered+developer+tools;Sweating+the+small+details+%E2%9C%A8" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -18,30 +19,80 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Tech Stack
+<h2 align="center">👋 About Me</h2>
+
+<p align="center">
+I'm a web developer who loves turning ideas into fast, clean and good-looking websites and web apps.<br/>
+I care about the details: smooth animations, tidy layouts and interfaces that feel great to use.
+</p>
+
+<p align="center">
+Right now I'm building full web apps with a Firebase backend, moving projects onto modern tooling like Vite,<br/>
+and exploring how AI can make development faster and more creative.
+</p>
+
+<p align="center">
+I'm always open to new ideas, collaborations and feedback, so feel free to say hi.
+</p>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,firebase,vite,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
+| | |
+|:--|:--|
+| 💼 **What I do** | Web design & development |
+| 🔭 **Exploring** | AI-powered tools and workflows |
+| 🧰 **Working with** | HTML · CSS · JavaScript · Firebase · Vite |
+| 🌐 **Portfolio** | [skullvension.pages.dev](https://skullvension.pages.dev) |
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 📊 GitHub Stats
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,firebase,vite,git,github,cloudflare,vscode&theme=dark" alt="Tech stack"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">📊 Live Stats</h2>
+
+<p align="center">
+  <img src="metrics.base.svg" alt="GitHub overview" width="100%"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">🧊 3D Contribution Calendar</h2>
+
+<p align="center">
+  <img src="metrics.isocalendar.svg" alt="3D contribution calendar" width="100%"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">💻 Most Used Languages</h2>
+
+<p align="center">
+  <img src="metrics.languages.svg" alt="Most used languages" width="100%"/>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SkullVension&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&ring_color=a78bfa" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkullVension&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=SkullVension&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" alt="Streak stats"/>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SkullVension/SkullVension/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SkullVension/SkullVension/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/SkullVension/SkullVension/output/github-contribution-grid-snake-dark.svg">
+</picture>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🤝 Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
 
