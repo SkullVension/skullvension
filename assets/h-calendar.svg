@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="Contribution Calendar">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.33" stop-color="#f472b6"/>
+      <stop offset="0.66" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="34" width="214" height="2" rx="1" fill="url(#flow)" opacity="0.85">
+    <animate attributeName="opacity" values="0;0.85" dur="1s" fill="freeze"/>
+  </rect>
+  <rect x="746" y="34" width="214" height="2" rx="1" fill="url(#flow)" opacity="0.85">
+    <animate attributeName="opacity" values="0;0.85" dur="1s" fill="freeze"/>
+  </rect>
+  <rect x="256" y="29" width="12" height="12" rx="2" fill="#a78bfa" transform="rotate(45 262 35)">
+    <animate attributeName="fill" values="#a78bfa;#f472b6;#67e8f9;#a78bfa" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="732" y="29" width="12" height="12" rx="2" fill="#67e8f9" transform="rotate(45 738 35)">
+    <animate attributeName="fill" values="#67e8f9;#a78bfa;#f472b6;#67e8f9" dur="6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="500" y="44" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="5" fill="url(#flow)" opacity="0">CONTRIBUTION CALENDAR
+    <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
+  </text>
+</svg>

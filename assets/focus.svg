@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Focus areas: Full-Stack, Automation, Cybersecurity, AI-Powered">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#a78bfa"/><stop offset="0.33" stop-color="#f472b6"/>
+      <stop offset="0.66" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="500 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161b2e"/><stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="4.0s" begin="0.0s" repeatCount="indefinite"/>
+    <rect x="30" y="14" width="220" height="190" rx="18" fill="url(#card)" stroke="url(#flow)" stroke-width="1.6" stroke-opacity="0.75"/>
+    <circle cx="140" cy="70" r="30" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g transform="translate(140 70)"><text x="0" y="9" text-anchor="middle" font-family="Consolas, monospace" font-size="28" font-weight="800" fill="url(#flow)">&lt;/&gt;</text></g>
+    <text x="140" y="132" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Full-Stack</text>
+    <text x="140" y="157" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">Front end, back end</text>
+    <text x="140" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">and data working as one</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="4.6s" begin="0.5s" repeatCount="indefinite"/>
+    <rect x="270" y="14" width="220" height="190" rx="18" fill="url(#card)" stroke="url(#flow)" stroke-width="1.6" stroke-opacity="0.75"/>
+    <circle cx="380" cy="70" r="30" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g transform="translate(380 70)"><g><circle r="9" fill="none" stroke="url(#flow)" stroke-width="3"/>
+      <circle r="16" fill="none" stroke="url(#flow)" stroke-width="7" stroke-dasharray="5 6.3"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></g></g>
+    <text x="380" y="132" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Automation</text>
+    <text x="380" y="157" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">Tools for the jobs that</text>
+    <text x="380" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">take too long by hand</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="5.2s" begin="1.0s" repeatCount="indefinite"/>
+    <rect x="510" y="14" width="220" height="190" rx="18" fill="url(#card)" stroke="url(#flow)" stroke-width="1.6" stroke-opacity="0.75"/>
+    <circle cx="620" cy="70" r="30" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g transform="translate(620 70)"><path d="M0,-18 L15,-11 V2 C15,12 8,17 0,21 C-8,17 -15,12 -15,2 V-11 Z" fill="none" stroke="url(#flow)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M-6,1 L-1,6 L8,-5" fill="none" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="620" y="132" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">Cybersecurity</text>
+    <text x="620" y="157" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">Learning how systems</text>
+    <text x="620" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">break and how to harden them</text>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -6; 0 0" dur="5.8s" begin="1.5s" repeatCount="indefinite"/>
+    <rect x="750" y="14" width="220" height="190" rx="18" fill="url(#card)" stroke="url(#flow)" stroke-width="1.6" stroke-opacity="0.75"/>
+    <circle cx="860" cy="70" r="30" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.08"/>
+    <g transform="translate(860 70)"><path d="M0,-20 C2,-7 7,-2 20,0 C7,2 2,7 0,20 C-2,7 -7,2 -20,0 C-7,-2 -2,-7 0,-20Z" fill="url(#flow)">
+      <animateTransform attributeName="transform" type="scale" values="1;1.18;1" dur="2.6s" repeatCount="indefinite"/></path></g>
+    <text x="860" y="132" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="800" fill="#ffffff">AI-Powered</text>
+    <text x="860" y="157" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">AI is part of my stack,</text>
+    <text x="860" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" fill="#9ca3af">so any language works</text>
+  </g>
+</svg>
